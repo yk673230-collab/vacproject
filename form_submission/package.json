@@ -1,0 +1,19 @@
+{
+  "name": "form-submission",
+  "version": "1.0.0",
+  "description": "Simple form submission project using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "form",
+    "submission"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
